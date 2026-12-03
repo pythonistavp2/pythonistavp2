@@ -9,7 +9,7 @@
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=pythonistaVP2&label=Profile+views&color=39ff14&style=flat" alt="views" />
+<img src="https://komarev.com/ghpvc/?username=pythonistavp2&label=Profile+views&color=39ff14&style=flat" alt="views" />
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="python" />
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" alt="js" />
 <img src="https://img.shields.io/badge/Extensions-39FF14?style=flat&logo=googlechrome&logoColor=black" alt="extensions" />
@@ -205,9 +205,11 @@ UQC4_hn0hEjfusNjwBHabSkh68pYhXUEL3daMb78YtEVqvby
 
 <div align="center">
 
-<!-- GitHub статистика (замени username если надо) -->
-<img src="https://github-readme-stats.vercel.app/api?username=pythonistaVP2&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=39ff14&icon_color=39ff14" width="47%" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=pythonistaVP2&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=39ff14" width="47%" />
+<!-- GitHub статистика — рабочий миррор (официальный vercel сейчас лежит с DEPLOYMENT_PAUSED) -->
+<img src="https://github-readme-stats-salesp07.vercel.app/api?username=pythonistavp2&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=39ff14&icon_color=39ff14" width="47%" />
+<img src="https://github-readme-stats-salesp07.vercel.app/api/top-langs/?username=pythonistavp2&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=39ff14" width="47%" />
+<br/>
+<img src="https://streak-stats.demolab.com?user=pythonistavp2&theme=tokyonight&hide_border=true&background=0d1117" width="60%" />
 
 <br/><br/>
 
