@@ -61,16 +61,52 @@ UQC4_hn0hEjfusNjwBHabSkh68pYhXUEL3daMb78YtEVqvby
 
 <div align="center">
 
-![Garry's Mod](https://img.shields.io/badge-Garry's_Mod-000000?style=flat&logo=steam&logoColor=white)
-![Dota 2](https://img.shields.io/badge-Dota_2-BB2D29?style=flat&logo=steam&logoColor=white)
-![Minecraft](https://img.shields.io/badge-Minecraft-62B47A?style=flat&logo=minecraft&logoColor=white)
-![CS2](https://img.shields.io/badge-CS2-F0A500?style=flat&logo=counterstrike&logoColor=black)
-![CS 1.6](https://img.shields.io/badge-CS_1.6-666666?style=flat&logo=steam&logoColor=white)
-![Roblox](https://img.shields.io/badge-Roblox-FF0000?style=flat&logo=roblox&logoColor=white)
-![Brawl Stars](https://img.shields.io/badge-Brawl_Stars-FFB800?style=flat&logo=supercell&logoColor=black)
-![Mafia 2](https://img.shields.io/badge-Mafia_2-1a1a1a?style=flat&logo=steam&logoColor=white)
+### ⭐ Любимые
 
-**Garry's Mod • Dota 2 • Minecraft • CS2 • CS 1.6 • Roblox • Brawl Stars • Mafia 2** и много ещё чего..
+<img src="https://img.shields.io/badge/Garrys_Mod-000000?style=flat&logo=steam&logoColor=white" alt="Garrys Mod" />
+<img src="https://img.shields.io/badge/Dota_2-BB2D29?style=flat&logo=valve&logoColor=white" alt="Dota 2" />
+<img src="https://img.shields.io/badge/Minecraft-62B47A?style=flat&logo=minecraft&logoColor=white" alt="Minecraft" />
+<img src="https://img.shields.io/badge/CS2-F0A500?style=flat&logo=counterstrike&logoColor=white" alt="CS2" />
+<img src="https://img.shields.io/badge/CS_1.6-666666?style=flat&logo=steam&logoColor=white" alt="CS 1.6" />
+<img src="https://img.shields.io/badge/Roblox-FF0000?style=flat&logo=roblox&logoColor=white" alt="Roblox" />
+<img src="https://img.shields.io/badge/Brawl_Stars-FFB800?style=flat&logo=supercell&logoColor=black" alt="Brawl Stars" />
+<img src="https://img.shields.io/badge/Mafia_2-1a1a1a?style=flat&logo=steam&logoColor=white" alt="Mafia 2" />
+
+### 🎯 Также играю / играл
+
+<img src="https://img.shields.io/badge/GTA_V-FCAF1A?style=flat&logo=rockstargames&logoColor=black" alt="GTA V" />
+<img src="https://img.shields.io/badge/GTA_San_Andreas-000000?style=flat&logo=rockstargames&logoColor=white" alt="GTA San Andreas" />
+<img src="https://img.shields.io/badge/Red_Dead_Redemption_2-CC0000?style=flat&logo=rockstargames&logoColor=white" alt="RDR 2" />
+<img src="https://img.shields.io/badge/Valorant-FF4655?style=flat&logo=valorant&logoColor=white" alt="Valorant" />
+<img src="https://img.shields.io/badge/Overwatch_2-FA9C1E?style=flat&logo=overwatch&logoColor=white" alt="Overwatch 2" />
+<img src="https://img.shields.io/badge/Apex_Legends-CD3333?style=flat&logo=apexlegends&logoColor=white" alt="Apex Legends" />
+<img src="https://img.shields.io/badge/Fortnite-9146FF?style=flat&logo=fortnite&logoColor=white" alt="Fortnite" />
+<img src="https://img.shields.io/badge/PUBG-F2A900?style=flat&logo=pubg&logoColor=black" alt="PUBG" />
+<img src="https://img.shields.io/badge/Rust-CE422B?style=flat&logo=facepunch&logoColor=white" alt="Rust" />
+<img src="https://img.shields.io/badge/Terraria-44A33E?style=flat&logo=steam&logoColor=white" alt="Terraria" />
+<img src="https://img.shields.io/badge/Portal_2-0089CF?style=flat&logo=valve&logoColor=white" alt="Portal 2" />
+<img src="https://img.shields.io/badge/Half_Life_2-F58220?style=flat&logo=valve&logoColor=white" alt="Half-Life 2" />
+<img src="https://img.shields.io/badge/Team_Fortress_2-B8383B?style=flat&logo=steam&logoColor=white" alt="Team Fortress 2" />
+<img src="https://img.shields.io/badge/Left_4_Dead_2-7A0E0E?style=flat&logo=steam&logoColor=white" alt="Left 4 Dead 2" />
+<img src="https://img.shields.io/badge/Payday_2-1D4E89?style=flat&logo=steam&logoColor=white" alt="Payday 2" />
+<img src="https://img.shields.io/badge/Cyberpunk_2077-FCEE0A?style=flat&logo=cdprojektred&logoColor=black" alt="Cyberpunk 2077" />
+<img src="https://img.shields.io/badge/The_Witcher_3-7A0202?style=flat&logo=cdprojektred&logoColor=white" alt="The Witcher 3" />
+<img src="https://img.shields.io/badge/Elden_Ring-C9A86A?style=flat&logo=fromsoftware&logoColor=black" alt="Elden Ring" />
+<img src="https://img.shields.io/badge/League_of_Legends-0AC8B9?style=flat&logo=leagueoflegends&logoColor=black" alt="League of Legends" />
+<img src="https://img.shields.io/badge/Genshin_Impact-ECE5D8?style=flat&logo=hoyoverse&logoColor=black" alt="Genshin Impact" />
+<img src="https://img.shields.io/badge/Honkai_Star_Rail-FFFFFF?style=flat&logo=hoyoverse&logoColor=black" alt="Honkai Star Rail" />
+<img src="https://img.shields.io/badge/Clash_of_Clans-F8C731?style=flat&logo=supercell&logoColor=black" alt="Clash of Clans" />
+<img src="https://img.shields.io/badge/Clash_Royale-1CB5E0?style=flat&logo=supercell&logoColor=white" alt="Clash Royale" />
+<img src="https://img.shields.io/badge/Free_Fire-FF6F00?style=flat&logo=garena&logoColor=white" alt="Free Fire" />
+<img src="https://img.shields.io/badge/Fall_Guys-EC008C?style=flat&logo=epicgames&logoColor=white" alt="Fall Guys" />
+<img src="https://img.shields.io/badge/World_of_Tanks-5A6068?style=flat&logo=wargaming&logoColor=white" alt="World of Tanks" />
+<img src="https://img.shields.io/badge/War_Thunder-4A7C59?style=flat&logo=steam&logoColor=white" alt="War Thunder" />
+<img src="https://img.shields.io/badge/Among_Us-ED1C24?style=flat&logoColor=white" alt="Among Us" />
+<img src="https://img.shields.io/badge/Standoff_2-FFD500?style=flat&logoColor=black" alt="Standoff 2" />
+<img src="https://img.shields.io/badge/Mobile_Legends-00C853?style=flat&logoColor=white" alt="Mobile Legends" />
+<img src="https://img.shields.io/badge/Hollow_Knight-E8E8E8?style=flat&logoColor=black" alt="Hollow Knight" />
+
+**Garry's Mod • Dota 2 • Minecraft • CS2 • CS 1.6 • Roblox • Brawl Stars • Mafia 2** — любимые, плюс GTA V, RDR 2, Valorant, Fortnite, Apex, PUBG, Rust, Terraria, Portal 2, Half-Life 2, TF 2, L4D 2, Payday 2, Cyberpunk 2077, Ведьмак 3, Elden Ring, LoL, Genshin, Honkai, Clash of Clans, Clash Royale, Free Fire, Fall Guys, WoT, War Thunder, Among Us, Standoff 2, Mobile Legends, Hollow Knight и много ещё чего..
 
 </div>
 
