@@ -202,6 +202,7 @@ UQC4_hn0hEjfusNjwBHabSkh68pYhXUEL3daMb78YtEVqvby
 <a href="https://t.me/AI_editor_VP"><img src="https://img.shields.io/badge/AI_редактор-000000?style=for-the-badge&logo=telegram&logoColor=39FF14" alt="ai editor" /></a>
 <a href="https://t.me/Extensionq"><img src="https://img.shields.io/badge/Расширения_браузеров-000000?style=for-the-badge&logo=telegram&logoColor=39FF14" alt="extensions" /></a>
 <a href="https://t.me/Prompy_For_AI"><img src="https://img.shields.io/badge/Промты_AI-000000?style=for-the-badge&logo=telegram&logoColor=39FF14" alt="prompts" /></a>
+<a href="https://pythonistavp2.github.io/CleanMeta/"><img src="https://img.shields.io/badge/CleanMeta-очистка_метаданных-000000?style=for-the-badge&logo=shield&logoColor=39FF14" alt="CleanMeta" /></a>
 
 </div>
 
@@ -215,6 +216,7 @@ UQC4_hn0hEjfusNjwBHabSkh68pYhXUEL3daMb78YtEVqvby
 | ◈ **Розыгрыши** | [t.me/Giveaways_Fr](https://t.me/Giveaways_Fr) |
 | ◈ **Новости** | [t.me/News_Python_Vp](https://t.me/News_Python_Vp) |
 | ◈ **Боты** | [t.me/Bots_VP](https://t.me/Bots_VP) |
+| ◈ **CleanMeta** — очистка метаданных онлайн | [pythonistavp2.github.io/CleanMeta](https://pythonistavp2.github.io/CleanMeta/) |
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=39ff14&height=2" width="100%" />
 
